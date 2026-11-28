@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题 / Security issue
+    url: https://github.com/L1angYun/HSRUnlocker/blob/main/SECURITY.md
+    about: 请勿通过公开 issue 报告安全漏洞。Do not report security vulnerabilities through a public issue.
+  - name: 使用说明与反馈方式 / Usage and feedback
+    url: https://github.com/L1angYun/HSRUnlocker/blob/main/README.md
+    about: 安装、移动端 UI、更新与反馈说明。Installation, mobile UI, updates and feedback guidance.

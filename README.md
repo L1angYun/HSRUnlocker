@@ -27,9 +27,9 @@
 
 ### 反馈与开发
 
-会话失败时，可从应用内提示打开 [GitHub Issues](https://github.com/L1angYun/HSRUnlocker/issues)。请附工具版本、复现步骤和必要的脱敏错误行；无需上传完整日志、个人路径、账号信息或内存转储。安全问题请参阅[安全说明](SECURITY.md)。
+会话失败时，可从应用内提示打开 [GitHub Issues](https://github.com/L1angYun/HSRUnlocker/issues/new/choose)。请按模板填写：标题用一句话概括现象，并附工具版本、复现步骤和必要的脱敏错误行；无需上传完整日志、个人路径、账号信息或内存转储。安全问题请参阅[安全说明](SECURITY.md)，不要开公开 issue。
 
-可从失败提示或「运行日志」导出当前会话的诊断 TXT。文件包含工具版本、Windows 版本和帧率读写错误码，不包含原始日志、文件路径或进程编号。分享前请先检查。
+可从失败提示或「运行日志」导出当前会话的诊断 TXT。文件包含工具版本、Windows 版本和帧率读写错误码，不包含原始日志、文件路径或进程编号。若失败后工具一直停在「正在还原」，请先等 5–10 秒再导出，这样会包含最终状态。分享前请先检查。
 
 构建、测试和发布步骤见[参与开发](CONTRIBUTING.md)。本项目在开发中使用 AI 辅助，未经独立安全审计。
 
@@ -56,9 +56,9 @@ To use mobile UI, close the game, enable the option, then launch it through the 
 
 ### Feedback and development
 
-If a session fails, the notice in the app links to [GitHub Issues](https://github.com/L1angYun/HSRUnlocker/issues). Include the app version, steps to reproduce, and any relevant sanitized error lines. Leave out full logs, personal paths, account details, and memory dumps. For security issues, see the [security policy](SECURITY.md).
+If a session fails, the notice in the app links to [GitHub Issues](https://github.com/L1angYun/HSRUnlocker/issues/new/choose). Fill in the template: use a one-line title that describes the symptom, and include the app version, steps to reproduce, and any relevant sanitized error lines. Leave out full logs, personal paths, account details, and memory dumps. For security issues, see the [security policy](SECURITY.md); do not open a public issue.
 
-Export a TXT report for the current session from the failure notice or **Activity log**. It includes the app and Windows versions and frame cap error codes, without raw logs, file paths, or process IDs. Review it before sharing.
+Export a TXT report for the current session from the failure notice or **Activity log**. It includes the app and Windows versions and frame cap error codes, without raw logs, file paths, or process IDs. If the app stays on **restoring** after a failure, wait 5–10 seconds before exporting so the final state is included. Review it before sharing.
 
 See [Contributing](CONTRIBUTING.md#english) for build, test, and release instructions. The project is developed with AI assistance and has not undergone an independent security audit.
 

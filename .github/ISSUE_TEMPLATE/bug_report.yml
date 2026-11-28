@@ -1,0 +1,126 @@
+name: Bug 报告 / Bug report
+description: 会话失败、帧率 / FOV / 移动端 UI / 更新等异常。Session failures, FPS, FOV, mobile UI and update issues.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 提交前请确认 / Before you submit
+        - 请先更新到[最新版本](https://github.com/L1angYun/HSRUnlocker/releases/latest)并重试。Update to the latest release and retry.
+        - 中文或 English 均可。Chinese and English are both fine.
+        - 请勿粘贴账号信息、完整文件路径、未脱敏日志或内存转储。Never include account details, full paths, unsanitized logs, or memory dumps.
+        - 安全漏洞请按 [SECURITY.md](https://github.com/L1angYun/HSRUnlocker/blob/main/SECURITY.md) 私下报告，不要开公开 issue。Report security issues privately.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: 工具版本 / App version
+      description: 设置页或「版本更新」中显示的版本号。The version shown in Settings or Updates.
+      placeholder: 例如 / e.g. 1.3.8
+    validations:
+      required: true
+
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 问题现象 / What happened
+      description: |
+        请写清大致时间（含时区）、当时在做什么、工具显示的状态和提示文字、游戏是否正常、帧率有没有变化。
+        Describe the time (with time zone), what you were doing, the app status/message, and whether the game and FPS were affected.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: |
+        使用「启动游戏」还是「连接游戏」？连接后大约多久出现？必现还是偶发？
+        Did you use Launch game or Connect to game? How long after attaching does it happen? Always or intermittent?
+      placeholder: |
+        1. 打开工具，选择……
+        2. 启动游戏，等待……
+        3. 约 … 分钟后出现……
+    validations:
+      required: true
+
+  - type: input
+    id: game
+    attributes:
+      label: 游戏客户端与版本 / Game client and version
+      description: |
+        版本号可从游戏目录 config.ini 的 game_version 查看；只写版本号，不要粘贴完整路径。
+        Read game_version from config.ini; version number only, no full paths.
+      placeholder: 例如 / e.g. 4.7.0 国服 / 4.7.0 Global
+    validations:
+      required: true
+
+  - type: dropdown
+    id: administrator
+    attributes:
+      label: 是否以管理员身份运行工具 / Run as administrator
+      description: 正常启动工具时应出现 Windows 管理员（UAC）提示。The UAC prompt should appear when the app starts.
+      options:
+        - 是 / Yes
+        - 否 / No
+        - 不确定 / Not sure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: features
+    attributes:
+      label: 会话中启用的功能 / Features enabled in the session
+      options:
+        - label: FOV 调整 / FOV offset
+        - label: 防止角色淡出 / Character fading prevention
+        - label: 移动端 UI / Mobile UI
+        - label: 以上都没有 / None of these
+
+  - type: checkboxes
+    id: environment
+    attributes:
+      label: 安全软件与其他工具 / Security software and other tools
+      description: 这些信息有助于判断「访问被拒绝」（Win32 5）等错误。This helps identify access-denied (Win32 5) causes.
+      options:
+        - label: 360 安全卫士
+        - label: 火绒 / Huorong
+        - label: 腾讯电脑管家 / Tencent PC Manager
+        - label: 仅 Windows Defender / Defender only
+        - label: 游戏加速器、录屏、Mod 加载器等 / Accelerators, overlays, mod loaders
+        - label: 不确定 / Not sure
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 诊断 TXT / Diagnostics TXT
+      description: |
+        从失败提示或「运行日志」导出后粘贴内容。若工具一直停在「正在还原」，请等 5–10 秒再导出，以便包含最终状态。
+        Export from the failure notice or Activity log. If the app stays on "restoring", wait 5–10 seconds and export again.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本 / Windows version
+      description: 按 Win+R 输入 winver 查看。Run winver if unsure.
+      placeholder: 例如 / e.g. Windows 11 25H2 (26200)
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息 / Additional context
+      description: 其他线索、截图（请遮盖个人信息）或其他工具的操作记录。Other clues, screenshots (redact personal data), or steps in other tools.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 确认 / Confirmation
+      options:
+        - label: 以上内容不含账号信息、完整文件路径或内存转储。The report contains no account details, full paths, or memory dumps.
+          required: true
