@@ -8,8 +8,8 @@ internal static class UpdateMirrorDownloadVerification
 {
     private const string FileName = "HSRUnlocker-1.2.3-win-x64-Setup.exe";
     private const string GitHub = "https://github.com/L1angYun/HSRUnlocker/releases/download/v1.2.3/HSRUnlocker-1.2.3-win-x64-Setup.exe";
-    private const string Gitee = "https://gitee.com/liangyun_Liu/HSRUnlocker/releases/download/v1.2.3/HSRUnlocker-1.2.3-win-x64-Setup.exe";
-    private const string Attachment = "https://gitee.com/liangyun_Liu/HSRUnlocker/attach_files/123/download/HSRUnlocker-1.2.3-win-x64-Setup.exe";
+    private const string Gitee = "https://gitee.com/L1angyun/HSRUnlocker/releases/download/v1.2.3/HSRUnlocker-1.2.3-win-x64-Setup.exe";
+    private const string Attachment = "https://gitee.com/L1angyun/HSRUnlocker/attach_files/123/download/HSRUnlocker-1.2.3-win-x64-Setup.exe";
     private const string Cdn = "https://foruda.gitee.com/attach_file/456/HSRUnlocker-1.2.3-win-x64-Setup.exe?fixture-signature=private-fixture-value";
     private const string LowercaseCdn = "https://foruda.gitee.com/attach_file/456/hsrunlocker-1.2.3-win-x64-setup.exe?fixture-signature=synthetic-lowercase-value";
 
@@ -156,7 +156,7 @@ internal static class UpdateMirrorDownloadVerification
                 var requests = new List<string>();
                 using var client = Client(requests, (request, _) => Task.FromResult(
                     request.RequestUri.AbsoluteUri == Gitee && redirected
-                        ? Redirect("/liangyun_Liu/HSRUnlocker/attach_files/123/download/" + FileName)
+                        ? Redirect("/L1angyun/HSRUnlocker/attach_files/123/download/" + FileName)
                         : request.RequestUri.AbsoluteUri == Attachment
                             ? Redirect(Cdn)
                             : Response(payload)));
@@ -209,16 +209,17 @@ internal static class UpdateMirrorDownloadVerification
                 (GitHub, "https://attacker.invalid/" + FileName, "untrusted host"),
                 (GitHub, "https://gitee.com.evil.invalid/" + FileName, "lookalike Gitee host"),
                 (Gitee, "https://gitee.com/unrelated/repository/attach_files/123/download/" + FileName, "another Gitee repository"),
-                (Gitee, "https://gitee.com/liangyun_liu/HSRUnlocker/attach_files/123/download/" + FileName, "changed owned repository casing"),
-                (Gitee, "https://gitee.com/liangyun_Liu/HSRUnlocker/attach_files/123/download/hsrunlocker-1.2.3-win-x64-setup.exe", "lowercase owned attachment basename"),
-                (Gitee, "https://gitee.com/liangyun_Liu/HSRUnlocker/releases/download/v1.2.3/hsrunlocker-1.2.3-win-x64-setup.exe", "lowercase release basename"),
+                (Gitee, "https://gitee.com/liangyun_Liu/HSRUnlocker/attach_files/123/download/" + FileName, "retired Gitee repository"),
+                (Gitee, "https://gitee.com/l1angyun/HSRUnlocker/attach_files/123/download/" + FileName, "changed owned repository casing"),
+                (Gitee, "https://gitee.com/L1angyun/HSRUnlocker/attach_files/123/download/hsrunlocker-1.2.3-win-x64-setup.exe", "lowercase owned attachment basename"),
+                (Gitee, "https://gitee.com/L1angyun/HSRUnlocker/releases/download/v1.2.3/hsrunlocker-1.2.3-win-x64-setup.exe", "lowercase release basename"),
                 (Gitee, "https://foruda.gitee.com.evil.invalid/attach_file/456/" + FileName, "lookalike CDN host"),
                 (Gitee, Cdn, "Gitee CDN bypass without an owned attachment"),
                 (Gitee, LowercaseCdn, "lowercase Gitee CDN bypass without an owned attachment"),
                 (Gitee, Attachment + "#fragment", "attachment fragment"),
                 (Gitee, Attachment + "?query=unexpected", "attachment query"),
-                (Gitee, "https://user@gitee.com/liangyun_Liu/HSRUnlocker/attach_files/123/download/" + FileName, "attachment userinfo"),
-                (Gitee, "https://gitee.com:444/liangyun_Liu/HSRUnlocker/attach_files/123/download/" + FileName, "attachment non-443 port")
+                (Gitee, "https://user@gitee.com/L1angyun/HSRUnlocker/attach_files/123/download/" + FileName, "attachment userinfo"),
+                (Gitee, "https://gitee.com:444/L1angyun/HSRUnlocker/attach_files/123/download/" + FileName, "attachment non-443 port")
             })
             {
                 var requests = new List<string>();

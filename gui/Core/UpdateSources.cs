@@ -10,8 +10,8 @@ namespace StarRailUnlocker.Core
     internal static class UpdateSources
     {
         internal const string GitHubRoot = "https://github.com/L1angYun/HSRUnlocker";
-        internal const string GiteeRoot = "https://gitee.com/liangyun_Liu/HSRUnlocker";
-        internal static readonly Uri GiteeReleases = new("https://gitee.com/api/v5/repos/liangyun_Liu/HSRUnlocker/releases?direction=desc&per_page=100");
+        internal const string GiteeRoot = "https://gitee.com/L1angyun/HSRUnlocker";
+        internal static readonly Uri GiteeReleases = new("https://gitee.com/api/v5/repos/L1angyun/HSRUnlocker/releases?direction=desc&per_page=100");
 
         internal static Uri FileUri(string tag, string fileName, bool gitee) =>
             new((gitee ? GiteeRoot : GitHubRoot) + "/releases/download/" + tag + "/" + fileName);
@@ -139,7 +139,7 @@ namespace StarRailUnlocker.Core
             string host = gitee ? "gitee.com" : "github.com";
             if (uri.Host.Equals(host, StringComparison.OrdinalIgnoreCase) && uri.Query.Length == 0)
             {
-                string repository = gitee ? "/liangyun_Liu/HSRUnlocker" : "/L1angYun/HSRUnlocker";
+                string repository = gitee ? "/L1angyun/HSRUnlocker" : "/L1angYun/HSRUnlocker";
                 if (!gitee && expectedTag == null && fileName == "update.json"
                     && uri.AbsolutePath == repository + "/releases/latest/download/update.json") return FileLocation.Release;
                 string prefix = repository + "/releases/download/";

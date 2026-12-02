@@ -10,7 +10,7 @@
 
 崩坏：星穹铁道帧率解锁工具，支持 10–480 FPS 上限、FOV 调整、移动端 UI 与安全区设置，以及实验性的防止角色淡出功能。
 
-**下载：** [GitHub Releases](https://github.com/L1angYun/HSRUnlocker/releases) · [Gitee Releases](https://gitee.com/liangyun_Liu/HSRUnlocker/releases)
+**下载：** [GitHub Releases](https://github.com/L1angYun/HSRUnlocker/releases) · [Gitee Releases](https://gitee.com/L1angyun/HSRUnlocker/releases)
 
 需要 Windows 10 22H2（19045）或更新的 Windows 版本（x64）和管理员权限。Windows 10 和 Windows 11 使用同一个安装包。缺少运行组件时，安装程序会从微软下载。
 
@@ -39,7 +39,7 @@
 
 An FPS unlocker for Honkai: Star Rail, with a 10–480 FPS cap, FOV adjustment, mobile UI and safe-area settings, and an experimental option to prevent character fading.
 
-**Download:** [GitHub Releases](https://github.com/L1angYun/HSRUnlocker/releases) · [Gitee Releases](https://gitee.com/liangyun_Liu/HSRUnlocker/releases)
+**Download:** [GitHub Releases](https://github.com/L1angYun/HSRUnlocker/releases) · [Gitee Releases](https://gitee.com/L1angyun/HSRUnlocker/releases)
 
 Requires Windows 10 22H2 (build 19045) or later and administrator privileges. The same x64 installer works on Windows 10 and Windows 11. Setup downloads missing runtime components from Microsoft.
 

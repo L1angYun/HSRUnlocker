@@ -254,8 +254,8 @@ internal static class UpdateVerification
                 "fallback tag binding: " + sample.Name);
         }
 
-        const string giteeList = "https://gitee.com/api/v5/repos/liangyun_Liu/HSRUnlocker/releases?direction=desc&per_page=100";
-        const string giteeManifest = "https://gitee.com/liangyun_Liu/HSRUnlocker/releases/download/v1.2.3/update.json";
+        const string giteeList = "https://gitee.com/api/v5/repos/L1angyun/HSRUnlocker/releases?direction=desc&per_page=100";
+        const string giteeManifest = "https://gitee.com/L1angyun/HSRUnlocker/releases/download/v1.2.3/update.json";
         foreach (bool validGitHub in new[] { false, true })
         {
             var requests = new List<string>();
